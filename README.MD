@@ -27,12 +27,13 @@ Este projeto realiza um processo **ETL (Extract, Transform, Load)** para coletar
 
 ## 📂 Estrutura do Projeto
 
+````bash
 etl/
 │── utils/
-│ ├── api_connectors.py # Scripts de conexão com as APIs do Banco Mundial
-│ ├── data_processor.py # Processamento e gravação dos dados no MongoDB
-│── main.py # Script principal que executa o ETL
-│── .env # Variáveis de ambiente (MONGO_URI)
+│   ├── api_connectors.py   # Scripts de conexão com as APIs do Banco Mundial
+│   ├── data_processor.py   # Processamento e gravação dos dados no MongoDB
+│── main.py                 # Script principal que executa o ETL
+│── .env                    # Variáveis de ambiente (MONGO_URI)
 
 ---
 
@@ -121,6 +122,7 @@ Processo ETL concluído com sucesso!
 ###👨‍💻 Autor
 
 #Projeto desenvolvido como prática de ETL com Python + MongoDB.
-```
-"# population-income-comparison" 
-"# population-income-comparison" 
+````
+
+"# population-income-comparison"
+"# population-income-comparison"
